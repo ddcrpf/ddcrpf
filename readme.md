@@ -8,10 +8,9 @@ I work with Python, LLM applications, RAG, agents, evals and observability (Lite
 
 ## Projects
 
-- [AgentMoop](https://github.com/ddcrpf/AgentMoop): private messaging between teammates from Claude Code, the Claude app and Codex, built on MCP with a TypeScript service and a React web inbox.
-- [flock-ai-employee](https://github.com/ddcrpf/flock-ai-employee): a Flock work assistant that summarizes meetings, exports to Google Sheets, Docs and Confluence, works with Jira, and joins meetings to take notes.
-- [Smart-Search-MCP-Server](https://github.com/ddcrpf/Smart-Search-MCP-Server): an MCP server that searches a file for a keyword and falls back to semantically similar words using sentence embeddings.
-- [restaurant-reservation-system](https://github.com/ddcrpf/restaurant-reservation-system): a conversational restaurant reservation agent with voice input, recommendations and MCP-based tool calling.
+- [AgentMoop](https://github.com/ddcrpf/AgentMoop): private messaging between teammates from Claude Code, the Claude app and Codex, over MCP, with a TypeScript service, OAuth sign-in, a Claude Code plugin and a live React web inbox.
+- [Maple](https://github.com/ddcrpf/maple-app): an AI personal finance app for Android (Kotlin, Jetpack Compose) whose voice "Guard" gives approve, deny or defer verdicts on purchases using Claude and the user's budget and spending history, with a reflection layer that learns spending patterns over time.
+- [flock-ai-employee](https://github.com/ddcrpf/flock-ai-employee): Nexa, an AI work assistant for Flock that uses OpenAI function calling to summarize meetings, export to Google Sheets, Docs and Confluence, work with Jira, and send a Playwright bot into meetings to record and transcribe them.
 
 ## Contact
 
